@@ -86,6 +86,7 @@ The project uses both:
 
 ## Project Structure
 
+```bash
 enhanced-calculator/
 ├── app/
 │   ├── __init__.py
@@ -110,14 +111,17 @@ enhanced-calculator/
 ├── pytest.ini
 ├── requirements.txt
 └── README.md
-
+```
 ---
 
 ## Setup Instructions
 
-Create virtual environment:
+### Create virtual environment
+
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
+```
 
 Install dependencies:
 pip install -r requirements.txt
@@ -145,8 +149,11 @@ Goodbye!
 
 ## Testing
 
-Run tests:
+### Run tests
+
+```bash
 pytest
+```
 
 Run with coverage:
 pytest --cov=app --cov-branch --cov-report=term-missing
